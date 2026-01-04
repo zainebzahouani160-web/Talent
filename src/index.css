@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Ultra-Modern Minimalist - Violet Psychology Theme */
+    --background: 270 20% 98%;
+    --foreground: 270 14% 10%;
+
+    /* Pure White Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 270 14% 10%;
+
+    /* Clean Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 14% 10%;
+
+    /* Violet Purple - Psychology & HR */
+    --primary: 270 60% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Subtle Secondary */
+    --secondary: 270 20% 96%;
+    --secondary-foreground: 270 14% 10%;
+
+    /* Light Gray Muted with violet tint */
+    --muted: 270 15% 96%;
+    --muted-foreground: 270 10% 46%;
+
+    /* Accent - Lavender */
+    --accent: 270 30% 95%;
+    --accent-foreground: 270 60% 50%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success - Clean Green */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning */
+    --warning: 38 92% 50%;
+    --warning-foreground: 270 14% 10%;
+
+    /* Fine Light Borders with violet tint */
+    --border: 270 15% 90%;
+    --input: 270 15% 90%;
+    --ring: 270 60% 60%;
+    --ring-offset: 0 0% 100%;
+
+    /* Modern Radius - Slightly rounded */
+    --radius: 0.5rem;
+
+    /* Pipeline stage colors - Violet-harmonized palette */
+    --stage-new: 270 15% 96%;
+    --stage-hr: 270 50% 94%;
+    --stage-tech: 280 50% 94%;
+    --stage-manager: 38 92% 95%;
+    --stage-offer: 142 50% 94%;
+    --stage-hired: 142 71% 45%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 270 14% 10%;
+    --sidebar-primary: 270 60% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 20% 96%;
+    --sidebar-accent-foreground: 270 60% 50%;
+    --sidebar-border: 270 15% 90%;
+    --sidebar-ring: 270 60% 55%;
+
+    /* Chart colors - Violet-based palette */
+    --chart-1: 270 60% 55%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 280 70% 60%;
+    --chart-4: 250 60% 55%;
+    --chart-5: 38 92% 50%;
+    --sidebar: 0 0% 100%;
+
+    /* Typography */
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+  }
+
+  .dark {
+    /* Dark mode - Violet Psychology Theme */
+    --background: 270 30% 6%;
+    --foreground: 270 20% 92%;
+
+    /* Elevated card surfaces */
+    --card: 270 25% 9%;
+    --card-foreground: 270 20% 92%;
+
+    --popover: 270 25% 9%;
+    --popover-foreground: 270 20% 92%;
+
+    /* Vibrant violet for dark mode */
+    --primary: 270 70% 65%;
+    --primary-foreground: 270 30% 6%;
+
+    /* More visible secondary */
+    --secondary: 270 25% 15%;
+    --secondary-foreground: 270 20% 92%;
+
+    /* Better muted contrast */
+    --muted: 270 25% 15%;
+    --muted-foreground: 270 20% 60%;
+
+    /* Accent with better visibility */
+    --accent: 270 30% 18%;
+    --accent-foreground: 270 70% 72%;
+
+    /* Destructive - more vivid */
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success - brighter green */
+    --success: 142 71% 55%;
+    --success-foreground: 270 30% 6%;
+
+    /* Warning - more visible */
+    --warning: 38 92% 55%;
+    --warning-foreground: 270 30% 6%;
+
+    /* Better border visibility */
+    --border: 270 25% 18%;
+    --input: 270 25% 18%;
+    --ring: 270 70% 65%;
+    --ring-offset: 270 30% 6%;
+
+    /* Stage colors - More vibrant for dark mode */
+    --stage-new: 270 25% 15%;
+    --stage-hr: 270 50% 22%;
+    --stage-tech: 280 50% 25%;
+    --stage-manager: 38 60% 22%;
+    --stage-offer: 142 50% 20%;
+    --stage-hired: 142 71% 50%;
+
+    /* Sidebar - Slightly elevated */
+    --sidebar-background: 270 30% 7%;
+    --sidebar-foreground: 270 20% 92%;
+    --sidebar-primary: 270 70% 65%;
+    --sidebar-primary-foreground: 270 30% 6%;
+    --sidebar-accent: 270 30% 18%;
+    --sidebar-accent-foreground: 270 70% 72%;
+    --sidebar-border: 270 25% 16%;
+    --sidebar-ring: 270 70% 65%;
+
+    /* Chart colors - Vivid for visibility */
+    --chart-1: 270 70% 65%;
+    --chart-2: 142 71% 55%;
+    --chart-3: 280 70% 65%;
+    --chart-4: 250 70% 65%;
+    --chart-5: 38 92% 60%;
+    --sidebar: 270 30% 7%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+
+  /* Elegant focus ring for all focusable elements */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  /* Remove default focus ring since we're using custom */
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  a:focus-visible {
+    @apply outline-none;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 3px;
+  }
+}

@@ -1,0 +1,13 @@
+project_id = "twpanfqogdqorlqoirwz"
+
+[functions.generate-feedback]
+verify_jwt = false
+
+[functions.analyze-cv]
+verify_jwt = false
+
+[functions.send-feedback-email]
+verify_jwt = false
+
+[functions.simulate-candidate]
+verify_jwt = false
